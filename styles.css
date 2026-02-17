@@ -1,0 +1,10 @@
+*{box-sizing:border-box;font-family:Segoe UI,Roboto,Arial,sans-serif}
+body{display:flex;align-items:center;justify-content:center;height:100vh;background:#f0f4f8;margin:0}
+.card{width:320px;padding:20px;border-radius:8px;background:white;box-shadow:0 6px 18px rgba(20,30,60,.08);text-align:center}
+form{display:flex;flex-direction:column;gap:12px}
+label{display:flex;flex-direction:column;align-items:flex-start;font-size:14px}
+input{width:100%;padding:8px;border:1px solid #d7e0ee;border-radius:4px}
+button{padding:10px;border:0;border-radius:6px;background:#0066ff;color:white;font-weight:600;cursor:pointer}
+.msg{height:20px;color:#b00020;font-size:13px;margin:0}
+.links{font-size:13px;color:#556}
+.links a{color:#0066ff;text-decoration:none}
